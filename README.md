@@ -1,3 +1,6 @@
+## Live Demo
+    [Try the Chatbot](https://langchainapp-5wuoazvjvxsctgrjwduwew.streamlit.app/)
+
 # Smart Chatbot (LangChain + Gemini + Streamlit)
 
 A simple AI chatbot built with **LangChain**, **Google Gemini**, and **Streamlit**.
